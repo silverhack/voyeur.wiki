@@ -1,6 +1,0 @@
-* Return a huge number of attributes on computers, users, containers/OUs, groups, ACL, etc...
-* Search for locked accounts, expired password, no password policy, etc...
-* Return a list of all privileged account in domain. (The script search in SID value instead in a group name)
-* Return a list of group’s modification (Users added/deleted for a specific group, etc...)
-* Multi-Threading support
-* Plugin Support
